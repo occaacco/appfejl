@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\MainWindow.g.cs
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\App.g.cs
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113_MarkupCompile.cache
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113_MarkupCompile.lref
+C:\Users\user\source\repos\P20251113\P20251113\bin\Debug\P20251113.exe.config
+C:\Users\user\source\repos\P20251113\P20251113\bin\Debug\P20251113.exe
+C:\Users\user\source\repos\P20251113\P20251113\bin\Debug\P20251113.pdb
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\MainWindow.baml
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.g.resources
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.Properties.Resources.resources
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.csproj.GenerateResource.cache
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.exe
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.pdb
+C:\Users\user\source\repos\P20251113\P20251113\obj\Debug\P20251113.exe.config

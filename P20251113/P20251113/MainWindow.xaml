@@ -1,0 +1,16 @@
+﻿<Window x:Class="P20251113.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:P20251113"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="textBox" HorizontalAlignment="Left" Margin="50,80,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="600" Height="75"/>
+        <RadioButton x:Name="radioButton1" Content="piros" HorizontalAlignment="Left" Margin="50,275,0,0" VerticalAlignment="Top" Height="25" Width="200" Checked="radioButton_Checked"/>
+        <RadioButton x:Name="radioButton2" Content="zöld" HorizontalAlignment="Left" Margin="50,300,0,0" VerticalAlignment="Top" Height="25" Width="200" Checked="radioButton_Checked"/>
+        <RadioButton x:Name="radioButton3" Content="kék" HorizontalAlignment="Left" Margin="50,325,0,0" VerticalAlignment="Top" Height="25" Width="200" Checked="radioButton_Checked"/>
+        <Rectangle x:Name="rectangle" HorizontalAlignment="Left" Height="75" Margin="325,265,0,0" Stroke="Black" VerticalAlignment="Top" Width="325" Fill="#FF0000"/>
+    </Grid>
+</Window>
